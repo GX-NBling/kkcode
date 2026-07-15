@@ -1,0 +1,32 @@
+# Build outputs
+/build/bin/
+/frontend/dist/
+
+# Wails cache
+/frontend/package.json.md5
+
+# Dependencies
+/frontend/node_modules/
+/vendor/
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

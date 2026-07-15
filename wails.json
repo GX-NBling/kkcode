@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "kkcode",
+  "outputfilename": "kkcode",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:5173",
+  "author": {
+    "name": "KKCode",
+    "email": ""
+  },
+  "info": {
+    "productName": "KKCode",
+    "productVersion": "2.0.0",
+    "copyright": "Copyright © 2026",
+    "comments": "Lightweight code editor built with Wails + Vue3 + CodeMirror 6"
+  }
+}
